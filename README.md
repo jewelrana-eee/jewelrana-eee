@@ -1,31 +1,37 @@
-<h1 align="center">Hi, I'm Jewel Rana</h1>
-
-<h3 align="center">Concept to Reality • Creative Engineering • Problem Solving</h3>
-
 <p align="center">
-  Electrical & Electronic Engineering student at <b>Daffodil International University</b>, Bangladesh.<br>
-  I like turning circuit ideas into working hardware, from simulation to final build.
+  <img src="assets/banner.svg" alt="Md. Jewel Rana" width="100%">
 </p>
 
-## Fields I Work In
-
 <p align="center">
-  <img src="assets/fields.svg" alt="Fields I work in" width="720">
+  <i><b>Every great machine begins as an idea that refused to stay on paper.</b></i>
 </p>
 
-## Skills & Tools
-
-<img src="assets/skills.svg" alt="Skills and tools" width="532">
-
-## GitHub Stats
+## Engineering Domains
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jewelrana-eee&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jewelrana-eee&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="assets/engineering.svg" alt="Power systems, power electronics and robotics" width="100%">
+</p>
+
+## Concept to Reality
+
+<p align="center">
+  <img src="assets/workflow.svg" alt="Idea, simulate, design, build, test" width="100%">
+</p>
+
+## Skills &amp; Tools
+
+<p align="center">
+  <img src="assets/skills.svg" alt="Skills and tools" width="100%">
+</p>
+
+<p align="justify">
+I believe engineering is more than designing circuits or writing code. It is about understanding problems, exploring possibilities, and turning ideas into solutions that make a difference. Every project teaches me something new, and every failure shows me a better way to build it.
 </p>
 
 ## Connect With Me
 
-<a href="https://www.linkedin.com/in/md-jewel-rana-21a760447"><img src="assets/linkedin.svg" alt="LinkedIn" width="32%"></a>
-<a href="https://www.facebook.com/share/19g2JKSZLf/"><img src="assets/facebook.svg" alt="Facebook" width="32%"></a>
-<a href="mailto:jewelrana15800@gmail.com"><img src="assets/email.svg" alt="Email" width="32%"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-jewel-rana1/"><img src="assets/linkedin.svg" alt="LinkedIn" width="32%"></a>
+  &nbsp;
+  <a href="mailto:jewelrana15800@gmail.com"><img src="assets/email.svg" alt="Email" width="32%"></a>
+</p>
